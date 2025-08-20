@@ -1,10 +1,13 @@
 using BlazorApp.Components;
+using Plugins.DataStore.InMemory;
+using Usecases.DataStorePluginInterfaces;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents();
+builder.Services.AddScoped<ICategoryRepository, CategoryInMemoryRepository>();
 
 var app = builder.Build();
 
