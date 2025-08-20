@@ -1,0 +1,20 @@
+# Dossiers Visual Studio
+.vs/
+*.vsidx
+*.suo
+*.user
+*.cache
+
+# Dossiers de build
+bin/
+obj/
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.db
+*.DS_Store
+
+# Dossiers de configuration
+node_modules/
+.env
